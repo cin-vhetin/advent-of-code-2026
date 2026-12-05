@@ -53,8 +53,8 @@ def load_waypoint_program()->str:
         # This feels slightly hacky
         for line in file:
             program_string = line
-
-    return program_string
+    # Add starting point
+    return 'r' + program_string
 
 
 calc_waypoint_length()
